@@ -30,10 +30,9 @@
     "k2gl/dsse": "^1.0"
   },
   "require-dev": {
-    "phpunit/phpunit": "^10|^11|^12",
+    "phpunit/phpunit": "^10|^11|^12|^13",
     "phpstan/phpstan": "^2.1",
-    "laravel/pint": "~1.20.0",
-    "k2gl/phpunit-fluent-assertions": "^12"
+    "k2gl/phpunit-fluent-assertions": "^12|^13"
   },
   "suggest": {
     "ext-sodium": "Required by the Ed25519 signer/verifier from k2gl/dsse used in the examples and tests."
