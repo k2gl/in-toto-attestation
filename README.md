@@ -106,6 +106,10 @@ They can be read as the raw `predicate` array, or modelled by companion packages
 implement `Predicate` and register a factory in a `PredicateRegistry` (e.g.
 `k2gl/slsa-provenance`); `Statement::predicate()` then returns the typed object.
 
+## Further reading
+
+- [Checking an attested artifact](docs/checking-subjects.md)
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Independent, clean-room implementation of the in-toto
